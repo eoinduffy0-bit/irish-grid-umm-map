@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated_at_utc": "2026-12-03T10:06:17.830694+00:00",
+  "generated_at_utc": "2026-12-04T07:06:39.914666+00:00",
   "features": [
     {
       "type": "Feature",
@@ -49,8 +49,8 @@
         "infrastructure": "Coolkeeragh - GU_500040 (C30)",
         "fuel": "Gas",
         "available_mw": 0.0,
-        "unavailable_mw": 0.0,
-        "status": "online"
+        "unavailable_mw": 425.0,
+        "status": "offline"
       }
     },
     {
@@ -83,8 +83,8 @@
         "infrastructure": "Dublin Bay - GU_400500 (DB1)",
         "fuel": "Gas",
         "available_mw": 0.0,
-        "unavailable_mw": 415.0,
-        "status": "offline"
+        "unavailable_mw": 0.0,
+        "status": "online"
       }
     },
     {
